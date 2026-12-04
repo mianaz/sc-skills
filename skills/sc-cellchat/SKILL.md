@@ -5,6 +5,19 @@ description: Use when inferring ligand-receptor cell-cell communication from ann
 
 # Single-Cell Cell–Cell Communication (CellChat v2)
 
+## Default displays
+
+Load scientific-plotting before selecting figures. For a general condition
+comparison, start with the same native network view for each requested condition
+(`netVisual_circle` for counts or interaction strength). Keep cell order, colors
+and edge scales comparable. Use `compareInteractions` for a requested group
+comparison of counts or weights. Use `netVisual_aggregate(..., layout = "chord")`
+for a pathway chord diagram and `netVisual_bubble` for ligand–receptor pairs
+when those are the requested readouts. Export individual plots. An explicit
+differential-network request calls for a documented comparative view such as
+`netVisual_diffInteraction` for the requested pair. Never introduce a custom
+difference in signal strength as a substitute for the underlying networks.
+
 ## When to use
 - User wants to know which cell types are "talking" to each other via secreted/membrane ligands and receptors
 - User wants to compare communication networks across conditions (e.g., tumour vs normal)
